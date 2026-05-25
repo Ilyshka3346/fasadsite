@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Проектирование, производство и монтаж фасадных систем под ключ для коммерческих, жилых и общественных зданий."
+    />
+    <title>Фасад Групп | Строительство фасадов под ключ</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Фасад Групп">
+        <span class="brand-mark">FG</span>
+        <span>
+          <strong>Фасад Групп</strong>
+          <small>проектирование и монтаж</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#projects">Работы</a>
+        <a href="#process">Процесс</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <a class="phone" href="tel:+74995522321">+7 499 552-23-21</a>
+        <button class="icon-button" type="button" data-menu-button aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Фасадные системы для бизнеса и девелопмента</p>
+            <h1>Строительство фасадов под ключ</h1>
+            <p class="lead">
+              Проектируем, производим, поставляем и монтируем вентилируемые фасады,
+              остекление и мокрые системы с контролем сроков на каждом этапе.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#contact">Рассчитать стоимость</a>
+              <a class="button secondary" href="#projects">Смотреть работы</a>
+            </div>
+          </div>
+
+          <aside class="hero-panel" aria-label="Ключевые показатели">
+            <div>
+              <span>14 лет</span>
+              <p>в фасадном строительстве</p>
+            </div>
+            <div>
+              <span>180+</span>
+              <p>объектов сдано</p>
+            </div>
+            <div>
+              <span>24/7</span>
+              <p>инженерный контроль монтажа</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="intro">
+        <div class="container intro-grid">
+          <div>
+            <p class="eyebrow">Что берем на себя</p>
+            <h2>Один подрядчик для всего фасадного контура</h2>
+          </div>
+          <p>
+            Закрываем путь от обследования здания и рабочей документации до
+            изготовления элементов, логистики на объект и сдачи фасада технадзору.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="container section-head">
+          <p class="eyebrow">Услуги</p>
+          <h2>Подбираем систему под задачу здания</h2>
+        </div>
+
+        <div class="container services-layout">
+          <div class="service-tabs" role="tablist" aria-label="Типы фасадов">
+            <button class="service-tab is-active" type="button" data-service="vent" role="tab">
+              Вентилируемые фасады
+            </button>
+            <button class="service-tab" type="button" data-service="wet" role="tab">
+              Мокрые фасады
+            </button>
+            <button class="service-tab" type="button" data-service="glass" role="tab">
+              Остекление
+            </button>
+            <button class="service-tab" type="button" data-service="metal" role="tab">
+              Металл и декор
+            </button>
+          </div>
+
+          <article class="service-detail" data-service-panel>
+            <img
+              src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1100&q=80"
+              alt="Современный фасад здания с металлической облицовкой"
+            />
+            <div>
+              <h3>Вентилируемые фасады</h3>
+              <p>
+                Керамогранит, композит, HPL-панели, металлокассеты и фиброцемент
+                на сертифицированной подсистеме с теплотехническим расчетом.
+              </p>
+              <ul>
+                <li>Обследование и обмеры</li>
+                <li>Раскладка панелей и узлы примыканий</li>
+                <li>Поставка материалов и монтаж</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section muted">
+        <div class="container estimator">
+          <div class="estimator-copy">
+            <p class="eyebrow">Предварительный расчет</p>
+            <h2>Оцените порядок бюджета за минуту</h2>
+            <p>
+              Укажите площадь фасада и тип системы. Финальную смету инженер
+              подготовит после обмеров, узлов и спецификации материалов.
+            </p>
+          </div>
+
+          <form class="calc" data-calc>
+            <label>
+              Площадь фасада, м²
+              <input type="range" min="100" max="6000" value="850" step="50" data-area />
+            </label>
+            <output data-area-output>850 м²</output>
+
+            <label>
+              Тип системы
+              <select data-system>
+                <option value="7200">Вентилируемый фасад</option>
+                <option value="5400">Мокрый фасад</option>
+                <option value="14500">Светопрозрачные конструкции</option>
+                <option value="8900">Металлокассеты</option>
+              </select>
+            </label>
+
+            <div class="calc-result">
+              <span>Ориентир бюджета</span>
+              <strong data-price>от 6,12 млн ₽</strong>
+            </div>
+            <a class="button primary" href="#contact">Получить точную смету</a>
+          </form>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container section-head project-head">
+          <div>
+            <p class="eyebrow">Наши работы</p>
+            <h2>Фасады для офисов, ЖК и общественных зданий</h2>
+          </div>
+          <div class="filters" aria-label="Фильтр работ">
+            <button class="filter is-active" type="button" data-filter="all">Все</button>
+            <button class="filter" type="button" data-filter="commercial">Коммерция</button>
+            <button class="filter" type="button" data-filter="housing">Жилье</button>
+            <button class="filter" type="button" data-filter="public">Общественные</button>
+          </div>
+        </div>
+
+        <div class="container project-grid">
+          <article class="project-card" data-category="commercial">
+            <img
+              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80"
+              alt="Офисное здание с современным фасадом"
+            />
+            <div>
+              <span>Бизнес-центр</span>
+              <h3>Композитные панели и витражное остекление</h3>
+              <p>4 200 м², монтаж за 72 дня</p>
+            </div>
+          </article>
+          <article class="project-card" data-category="housing">
+            <img
+              src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=80"
+              alt="Жилой дом с отделанным фасадом"
+            />
+            <div>
+              <span>Жилой комплекс</span>
+              <h3>Керамогранит и утепление фасада</h3>
+              <p>8 900 м², авторский надзор</p>
+            </div>
+          </article>
+          <article class="project-card" data-category="public">
+            <img
+              src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=80"
+              alt="Архитектурное общественное здание"
+            />
+            <div>
+              <span>Общественное здание</span>
+              <h3>HPL-панели и входные группы</h3>
+              <p>2 600 м², сложная геометрия</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split" id="process">
+        <div class="container split-grid">
+          <div class="process-image">
+            <img
+              src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1100&q=80"
+              alt="Инженеры обсуждают фасадный проект на строительной площадке"
+            />
+          </div>
+          <div>
+            <p class="eyebrow">Как работаем</p>
+            <h2>Прозрачный цикл от заявки до сдачи объекта</h2>
+            <ol class="steps">
+              <li>
+                <strong>Аудит объекта</strong>
+                <span>Осматриваем стены, собираем исходные данные, фиксируем ограничения.</span>
+              </li>
+              <li>
+                <strong>Проект и смета</strong>
+                <span>Готовим раскладку, узлы, ведомость материалов и календарный план.</span>
+              </li>
+              <li>
+                <strong>Производство и поставка</strong>
+                <span>Изготавливаем элементы, комплектуем подсистему, ведем логистику.</span>
+              </li>
+              <li>
+                <strong>Монтаж и сдача</strong>
+                <span>Контролируем качество, исполнительную документацию и закрытие этапов.</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted">
+        <div class="container trust-grid">
+          <div>
+            <p class="eyebrow">Надежность</p>
+            <h2>Сильная инженерия важнее красивых обещаний</h2>
+          </div>
+          <div class="trust-list">
+            <article>
+              <strong>Сертифицированные материалы</strong>
+              <p>Работаем с подсистемами и облицовкой, проходящими пожарные и климатические испытания.</p>
+            </article>
+            <article>
+              <strong>Технический надзор</strong>
+              <p>Ведем журнал работ, фотофиксацию скрытых узлов и контроль крепежа.</p>
+            </article>
+            <article>
+              <strong>Гарантия до 5 лет</strong>
+              <p>Передаем комплект документов и остаемся на связи после сдачи объекта.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="container contact-grid">
+          <div>
+            <p class="eyebrow">Заявка</p>
+            <h2>Получите расчет фасада для вашего объекта</h2>
+            <p>
+              Опишите задачу, площадь и стадию проекта. Инженер свяжется, уточнит
+              материалы и подготовит следующий шаг.
+            </p>
+            <div class="contact-points">
+              <a href="tel:+74995522321">+7 499 552-23-21</a>
+              <a href="mailto:info@fasadgroup.ru">info@fasadgroup.ru</a>
+            </div>
+          </div>
+
+          <form class="lead-form" data-form>
+            <label>
+              Имя
+              <input type="text" name="name" placeholder="Как к вам обращаться" required />
+            </label>
+            <label>
+              Телефон
+              <input type="tel" name="phone" placeholder="+7 ___ ___-__-__" required />
+            </label>
+            <label>
+              Объект
+              <select name="object">
+                <option>Коммерческое здание</option>
+                <option>Жилой комплекс</option>
+                <option>Общественное здание</option>
+                <option>Частный объект</option>
+              </select>
+            </label>
+            <label>
+              Комментарий
+              <textarea name="message" rows="4" placeholder="Площадь, город, желаемые материалы"></textarea>
+            </label>
+            <button class="button primary" type="submit">Отправить заявку</button>
+            <p class="policy">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>Фасад Групп</strong>
+          <p>Проектирование, производство и монтаж фасадных систем под ключ.</p>
+        </div>
+        <nav aria-label="Нижняя навигация">
+          <a href="#services">Услуги</a>
+          <a href="#projects">Работы</a>
+          <a href="#contact">Заявка</a>
+        </nav>
+      </div>
+    </footer>
+
+    <div class="toast" data-toast role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
